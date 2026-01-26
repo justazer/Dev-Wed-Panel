@@ -79,7 +79,7 @@ input {
     flex: 1;
     background: var(--glass);
     border: 1px solid rgba(255, 255, 255, 0.1);
-    padding: 14px 18px;
+    padding: 14px 45px 14px 18px;
     border-radius: 12px;
     color: white;
     font-size: 1rem;
@@ -90,6 +90,29 @@ input:focus {
     outline: none;
     border-color: var(--primary);
     background: rgba(255, 255, 255, 0.1);
+}
+
+.clear-btn {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: none;
+    padding: 0 5px;
+    transition: color 0.3s ease;
+}
+
+.clear-btn:hover {
+    color: var(--primary);
+}
+
+.clear-btn.visible {
+    display: block;
 }
 
 .btn-icon {
@@ -143,7 +166,6 @@ input:focus {
 
 .btn-send {
     width: 100%;
-    background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
     color: white;
     border: none;
     padding: 16px;
@@ -160,11 +182,27 @@ input:focus {
 
 .btn-send:hover {
     transform: translateY(-2px);
-    box-shadow: 0 10px 20px rgba(37, 211, 102, 0.2);
 }
 
 .btn-send:active {
     transform: translateY(0);
+}
+
+.btn-whatsapp {
+    background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+    margin-bottom: 12px;
+}
+
+.btn-instagram {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.btn-send:hover.btn-whatsapp {
+    box-shadow: 0 10px 20px rgba(37, 211, 102, 0.2);
+}
+
+.btn-send:hover.btn-instagram {
+    box-shadow: 0 10px 20px rgba(220, 39, 67, 0.2);
 }
 
 .btn-send svg {
